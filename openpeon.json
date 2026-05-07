@@ -1,0 +1,107 @@
+{
+  "cesp_version": "1.0",
+  "name": "nier-automata-2b",
+  "display_name": "2B (Nier Automata)",
+  "version": "1.0.0",
+  "description": "English voices for 2B from Nier Automata",
+  "author": {
+    "name": "Chris Welcz",
+    "github": "enolive"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "sounds/assuming-captain-duties.mp3", "label": "Assuming captain duties" },
+        { "file": "sounds/glory-to-mankind.mp3", "label": "Glory to mankind" },
+        { "file": "sounds/2b-here.mp3", "label": "2B here" },
+        { "file": "sounds/2b-to-operator-6o.mp3", "label": "2B to operator 6O" },
+        { "file": "sounds/everything-that-lives-is-designed-to-end.mp3", "label": "Everything that lives is designed to end" },
+        { "file": "sounds/kill-god.mp3", "label": "I often think about the god that blessed us with this cryptic puzzle and wonder if we ever have the chance to kill him" },
+        { "file": "sounds/emotions-are-prohibited.mp3", "label": "Emotions are prohibited" },
+        { "file": "sounds/feelings-are-prohibited.mp3", "label": "Feelings are prohibited" },
+        { "file": "sounds/target-aquired-ready-for-combat.mp3", "label": "Target aquired, ready for combat" },
+        { "file": "sounds/the-machines-have-gained-emotions-conciousness.mp3", "label": "The machines have gained emotions, conciousness" },
+        { "file": "sounds/killing.mp3", "label": "Hmmm, something tells me this is going to involve lot's of killing" },
+        { "file": "sounds/yorha-are-not-allowed-to-be-emotional-remember.mp3", "label": "YoRHa are not allowed to be emotional, remember?" }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        { "file": "sounds/copy-that.mp3", "label": "Copy that" },
+        { "file": "sounds/lets-go.mp3", "label": "Let's go, on it" },
+        { "file": "sounds/lets-go-back.mp3", "label": "Let's go back" },
+        { "file": "sounds/good-idea.mp3", "label": "Good idea" },
+        { "file": "sounds/im-aware-of-how-to-fight.mp3", "label": "I'm aware of how to fight" },
+        { "file": "sounds/you-dont-say.mp3", "label": "You don't say" },
+        { "file": "sounds/you-just-be-careful.mp3", "label": "You just be careful" },
+        { "file": "sounds/lets-take-this-bastards-down.mp3", "label": "Let's take these bastards down!" }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "sounds/awaiting-further-orders.mp3", "label": "Awaiting further orders" },
+        { "file": "sounds/patch-me-through-to-the-commander.mp3", "label": "Patch me through to the commander" },   
+        { "file": "sounds/this-ends-now.mp3", "label": "This ends now" },
+        { "file": "sounds/this-is-the-target.mp3", "label": "This is the target" },
+        { "file": "sounds/we-have-no-right-to-judge-we-are-soldiers-created-to-kill.mp3", "label": "We have no right to judge, we are soliders that were created to kill" },
+        { "file": "sounds/we-should-keep-fighting.mp3", "label": "We should keep fighting" },
+        { "file": "sounds/we-should-run-our-checks-on-the-consciousness-data-and-resupply.mp3", "label": "We should run our checks on the consciousness data and resupply" },
+        { "file": "sounds/what-the-hell-just-happen.mp3", "label": "What the hell just happen?" },
+        { "file": "sounds/lets-go-back-and-get-some-data-from-the-machines.mp3", "label": "Let's go back and get some data from the machines" },
+        { "file": "sounds/we-should-leave-before-more-enemies-arrive.mp3", "label": "We should leave before more enemies arrive" },
+        { "file": "sounds/thank-you.mp3", "label": "Thank you" },
+        { "file": "sounds/material-handover-complete.mp3", "label": "Material handover complete" }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        { "file": "sounds/didnt-i-kill-that-already.mp3", "label": "Did't I kill that already?" },
+        { "file": "sounds/i-didnt-know-machines-had-this-kind-of-intelligence.mp3", "label": "I didn't know machines had that kind of intelligence" },
+        { "file": "sounds/we-need-more-fire-power.mp3", "label": "We need more fire power" },
+        { "file": "sounds/what-the-hell.mp3", "label": "What the hell?" },
+        { "file": "sounds/you-know-nothing-about-humanity.mp3", "label": "You know nothing about humanity!" },
+        { "file": "sounds/would-you-just-die-already.mp3", "label": "Would you just die already!" },
+        { "file": "sounds/god-damned-machines.mp3", "label": "God damned machines!" },
+        { "file": "sounds/you-son-of-a-i-kill-you.mp3", "label": "You son of a, I kill you!" }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        { "file": "sounds/requesting-permission-to-engage.mp3", "label": "Requesting permission to engage" },
+        { "file": "sounds/seize-its-control-system.mp3", "label": "Seize its control system" },
+        { "file": "sounds/whats-this.mp3", "label": "What's this?" },
+        { "file": "sounds/what-is-this.mp3", "label": "What is this?" },
+        { "file": "sounds/who-is-this-guy.mp3", "label": "Who is this guy?" }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        { "file": "sounds/i-dont-have-time-for-you.mp3", "label": "I know, I don't have time for you" },        
+        { "file": "sounds/i-told-you-to-shut-up.mp3", "label": "I told you to shut up!" },    
+        { "file": "sounds/its-unnecessary.mp3", "label": "It's unnecessary" },
+        { "file": "sounds/more-meaningless-conjecture.mp3", "label": "More meaningless conjecture" }, 
+        { "file": "sounds/stay-focused.mp3", "label": "Stay focused" },
+        { "file": "sounds/youre-the-chatty-one.mp3", "label": "You're the chatty one" },
+        { "file": "sounds/shut-up.mp3", "label": "Shut up!" }
+      ]
+    },
+    "session.end": {
+      "sounds": [
+        { "file": "sounds/surrender-huh.mp3", "label": "Surrender, huh?" },
+        { "file": "sounds/well-sort-it-out-later.mp3", "label": "We'll sort it out later" },
+        { "file": "sounds/you-might-understand-yourself-someday.mp3", "label": "You might understand yourself someday" },
+        { "file": "sounds/right-theres-no-point-to-work-out-unsolvable-problems.mp3", "label": "Right, there's no point to work out unsolvable problems" },
+        { "file": "sounds/the-honor-was-mine.mp3", "label": "The honor was mine" }
+      ]
+    },
+    "task.progress": {
+      "sounds": [
+        { "file": "sounds/analyze-current-trends.mp3", "label": "Analyze current trends among the machines" },
+        { "file": "sounds/running-system-diagnostics.mp3", "label": "Running system diagnostics" },
+        { "file": "sounds/i-need-a-status-report.mp3", "label": "I need a status report" }
+      ]
+    }
+  }
+}
