@@ -1,8 +1,8 @@
 {
   "cesp_version": "1.0",
-  "name": "nier-automata-2b",
+  "name": "nier-2b",
   "display_name": "2B (Nier Automata)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "English voices for 2B from Nier Automata",
   "author": {
     "name": "Chris Welcz",
@@ -81,15 +81,12 @@
         { "file": "sounds/i-dont-have-time-for-you.mp3", "label": "I know, I don't have time for you" },        
         { "file": "sounds/i-told-you-to-shut-up.mp3", "label": "I told you to shut up!" },    
         { "file": "sounds/its-unnecessary.mp3", "label": "It's unnecessary" },
-        { "file": "sounds/more-meaningless-conjecture.mp3", "label": "More meaningless conjecture" }, 
-        { "file": "sounds/stay-focused.mp3", "label": "Stay focused" },
         { "file": "sounds/youre-the-chatty-one.mp3", "label": "You're the chatty one" },
         { "file": "sounds/shut-up.mp3", "label": "Shut up!" }
       ]
     },
     "session.end": {
       "sounds": [
-        { "file": "sounds/surrender-huh.mp3", "label": "Surrender, huh?" },
         { "file": "sounds/well-sort-it-out-later.mp3", "label": "We'll sort it out later" },
         { "file": "sounds/you-might-understand-yourself-someday.mp3", "label": "You might understand yourself someday" },
         { "file": "sounds/right-theres-no-point-to-work-out-unsolvable-problems.mp3", "label": "Right, there's no point to work out unsolvable problems" },
@@ -101,6 +98,13 @@
         { "file": "sounds/analyze-current-trends.mp3", "label": "Analyze current trends among the machines" },
         { "file": "sounds/running-system-diagnostics.mp3", "label": "Running system diagnostics" },
         { "file": "sounds/i-need-a-status-report.mp3", "label": "I need a status report" }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        { "file": "sounds/surrender-huh.mp3", "label": "Surrender, huh?" },
+        { "file": "sounds/stay-focused.mp3", "label": "Stay focused" },
+        { "file": "sounds/more-meaningless-conjecture.mp3", "label": "More meaningless conjecture" }
       ]
     }
   }
